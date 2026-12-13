@@ -1,35 +1,41 @@
+ 
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B65,100:00C9FF&height=210&section=header&text=Moneeb%20Rahman%20(Khan)%20Noori&fontSize=45&fontColor=FFFFFF&fontAlignY=38"
+    width="100%"
+    alt="Moneeb Rahman (Khan) Noori GitHub Profile Banner"
+  />
+</p>
+
+<h3 align="center">Full-Stack Software Engineer | AI & Computer Vision Engineer</h3>
+
+<p align="center">
+  <i>Engineering Software · Building Intelligent Systems · Connecting Technologies</i>
+</p>
 
 
-![Khan Noori — Full-Stack Software Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B65,100:00C9FF&height=210&section=header&text=KHAN%20NOORI&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20%26%20Computer%20Vision%20Engineer&descSize=15&descAlignY=60)
+<p align="center">
+  <img src="https://img.shields.io/badge/Software_Engineering-0A192F?style=for-the-badge&logo=code&logoColor=00D9FF" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-0A192F?style=for-the-badge&logo=probot&logoColor=00D9FF" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Computer_Vision-0A192F?style=for-the-badge&logo=opencv&logoColor=00D9FF" alt="Computer Vision" />
+</p>
 
-# Khan Noori
-
-### Full-Stack Software Engineer | AI & Computer Vision Engineer
-
-**Engineering Software · Building Intelligent Systems · Connecting Technologies**
-
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-0A192F?style=for-the-badge&logo=code&logoColor=00D9FF)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-0A192F?style=for-the-badge&logo=probot&logoColor=00D9FF)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-0A192F?style=for-the-badge&logo=opencv&logoColor=00D9FF)
-
-[![GitHub](https://img.shields.io/badge/GitHub-KhanNoori123-181717?style=flat-square&logo=github)](https://github.com/KhanNoori123)
+<p align="center">
+  <a href="https://github.com/KhanNoori123">
+    <img src="https://img.shields.io/badge/GitHub-KhanNoori123-181717?style=flat-square&logo=github" alt="GitHub">
+  </a>
+  <a href="mailto:moneeb.noori11@gmail.com">
+    <img src="https://img.shields.io/badge/Email-moneeb.noori11%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a **Full-Stack Software Engineer** specializing in designing, engineering, and developing scalable software applications, intelligent AI systems, and embedded solutions.
+I am a **Full-Stack Software Engineer** focused on developing scalable software applications, intelligent AI systems, and embedded solutions.
 
-My work combines software architecture, backend and frontend engineering, artificial intelligence, and hardware-software integration.
-
-| Engineering Area | Technologies & Expertise |
-|---|---|
-| 💻 Full-Stack Engineering | Python, Django, DRF, React.js |
-| ⚙️ Backend Engineering | REST APIs, System Architecture, Databases |
-| 🎨 Frontend Engineering | React.js, JavaScript, Tailwind CSS |
-| 🧠 AI & Computer Vision | OpenCV, Deep Learning, Object Detection |
-| 🔌 Embedded Systems | NVIDIA Jetson, Raspberry Pi, Arduino |
-| 🌐 IoT & Edge Computing | Embedded Python, Hardware Integration |
+My work combines backend and frontend development, software architecture, artificial intelligence, computer vision, and hardware-software integration.
 
 - 🚀 Developed 10+ practical AI, Computer Vision, and IoT projects.
 - 🏢 Professional experience with TTRA Management Information System (TTRA-MIS).
@@ -43,7 +49,7 @@ My work combines software architecture, backend and frontend engineering, artifi
 
 ![Skills](https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark)
 
-**Full-Stack Software Engineering**
+**Full-Stack Development**
 
 ![Skills](https://skillicons.dev/icons?i=django,react,tailwind,bootstrap&theme=dark)
 
@@ -58,90 +64,16 @@ My work combines software architecture, backend and frontend engineering, artifi
 
 ![Skills](https://skillicons.dev/icons?i=postgres,sqlite,redis,git,github,linux,vscode&theme=dark)
 
-**Additional Technologies**
-
-- Backend: Django REST Framework, Celery, Django Channels, WebSockets.
-- Frontend: Axios, React Router, Material UI.
-- AI: Deep Learning, Image Processing, Object Detection & Tracking.
-- Embedded: NVIDIA Jetson, Embedded Python, Edge Computing.
+**Additional Technologies:** Django REST Framework, Celery, WebSockets, Axios, React Router, Material UI, Deep Learning, Image Processing, Object Detection, and Edge AI.
 
 ---
 
-## 🚀 Featured Engineering Projects
+## 🚀 Selected Projects
 
-### 01. TTRA-MIS — Enterprise Management Information System
-
-Enterprise-level platform integrating organizational applications into a centralized management system.
-
-**Core Modules**
-- Human Resources & Attendance
-- Financial Management
-- Procurement Management
-- Document Archiving & Workflow
-- Project Management
-- Medical Clinic Management
-- Real-Time Communication
-
-**Role:** Full-Stack Software Engineer
-
-**Stack:** Python, Django, DRF, React, PostgreSQL, Redis, Celery.
-
-*Private repository due to organizational confidentiality.*
-
----
-
-### 02. AJMO — Organization Management System
-
-Independently engineered full-stack organizational platform with an administrative dashboard and public website.
-
-**Core Features**
-- Admin Dashboard & User Management
-- Authentication & Role-Based Access
-- News & Announcements
-- Media Management
-- Content Publishing
-- Interactive Maps
-- Responsive Public Website
-
-**Role:** Independent Full-Stack Software Engineer
-
-**Stack:** Python, Django, DRF, React, Tailwind CSS, SQLite, Leaflet.
-
----
-
-### 03. Electronics E-commerce — Online Shopping Platform
-
-React-based online electronics store for products including power banks and portable power stations.
-
-**Core Features**
-- Product Catalog
-- Search & Filtering
-- Product Details
-- Shopping Cart
-- Business Analytics Dashboard
-- Responsive Interface
-
-**Role:** Software Engineer
-
-**Stack:** React.js, JavaScript, HTML5, CSS3.
-
----
-
-### 04. AI, Computer Vision & IoT — Intelligent Systems
-
-A collection of 10+ practical engineering projects.
-
-**Development Areas**
-- Real-Time Object Detection & Tracking
-- Image & Video Processing
-- AI-Powered Vision Systems
-- NVIDIA Jetson Applications
-- Raspberry Pi Applications
-- Arduino & Microcontrollers
-- IoT & Hardware Integration
-- Edge AI
-
-**Stack:** Python, OpenCV, C/C++, Jetson, Raspberry Pi, Arduino.
+- **TTRA-MIS** — Enterprise Management Information System.
+- **AJMO** — Organization Management System.
+- **Electronics E-commerce** — Online electronics shopping platform.
+- **AI, Computer Vision & IoT** — Intelligent vision and embedded systems projects.
 
 ---
 
@@ -149,12 +81,11 @@ A collection of 10+ practical engineering projects.
 
 | Software Engineering | AI & Intelligent Systems |
 |---|---|
-| Full-Stack Engineering | Artificial Intelligence |
+| Full-Stack Development | Artificial Intelligence |
 | Backend Engineering | Computer Vision |
 | Software Architecture | Deep Learning |
 | REST API Development | Object Detection & Tracking |
 | Database Engineering | Image Processing |
-| Real-Time Applications | Intelligent Vision Systems |
 | Embedded Software | Edge AI |
 | IoT Integration | Robotics & Autonomous Systems |
 
@@ -178,11 +109,21 @@ A collection of 10+ practical engineering projects.
 
 ## 💡 Engineering the Future Through Software & Intelligence
 
-**Full-Stack Software Engineering | Artificial Intelligence | Computer Vision | Embedded Systems**
+<p align="center">
+  <b>Full-Stack Software Engineering | Artificial Intelligence | Computer Vision | Embedded Systems</b>
+</p>
 
-[![Explore My GitHub](https://img.shields.io/badge/EXPLORE_MY_GITHUB-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KhanNoori123)
+<p align="center">
+  <a href="https://github.com/KhanNoori123">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-00B8D9?style=for-the-badge&logo=github&logoColor=white" alt="Explore My GitHub">
+  </a>
+  <a href="mailto:moneeb.noori11@gmail.com">
+    <img src="https://img.shields.io/badge/CONTACT_ME-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me">
+  </a>
+</p>
 
-⭐ Thanks for visiting my profile!
+<p align="center">⭐ Thanks for visiting my profile!</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:123B65,100:071426&height=100&section=footer)
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:123B65,100:071426&height=100&section=footer" width="100%" alt="Footer">
+</p>
