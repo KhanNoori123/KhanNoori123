@@ -101,11 +101,6 @@ My work combines backend and frontend development, software architecture, artifi
 
 ---
 
-## 🐍 Contribution Activity
-
-![Contribution Snake](https://raw.githubusercontent.com/KhanNoori123/KhanNoori123/output/github-contribution-grid-snake-dark.svg)
-
----
 
 ## 💡 Engineering the Future Through Software & Intelligence
 
