@@ -100,6 +100,11 @@ My work combines backend and frontend development, software architecture, artifi
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=KhanNoori123&theme=tokyonight&hide_border=true)
 
 ---
+## 🐍 Contribution Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/KhanNoori123/KhanNoori123/output/github-contribution-grid-snake-dark.svg)
+
+---
 
 
 ## 💡 Engineering the Future Through Software & Intelligence
