@@ -1,239 +1,223 @@
-\<!-- ===================================================
-&#x20;    KHAN NOORI | GITHUB PROFILE README
-&#x20;    Professional Engineering Portfolio
-&#x20;    Theme: Dark Navy & Cyan
-\==================================================== -->
-
-\<div align="center">
-
-# 👋 Hi, I'm Khan Noori
-
-### Full-Stack Software Engineer | AI & Computer Vision Engineer
-
-**Engineering Software · Building Intelligent Systems · Connecting Technologies**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/FULL--STACK_SOFTWARE_ENGINEERING-0A192F?style=for-the-badge&logo=code&logoColor=00D9FF](https://img.shields.io/badge/FULL--STACK_SOFTWARE_ENGINEERING-0A192F?style=for-the-badge\&logo=code\&logoColor=00D9FF)"/>
-&#x20; \<img src="[https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-0A192F?style=for-the-badge&logo=probot&logoColor=00D9FF](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-0A192F?style=for-the-badge\&logo=probot\&logoColor=00D9FF)"/>
-&#x20; \<img src="[https://img.shields.io/badge/COMPUTER_VISION-0A192F?style=for-the-badge&logo=opencv&logoColor=00D9FF](https://img.shields.io/badge/COMPUTER_VISION-0A192F?style=for-the-badge\&logo=opencv\&logoColor=00D9FF)"/>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B65,100:00C9FF&height=210&section=header&text=KHAN%20NOORI&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20%26%20Computer%20Vision%20Engineer&descSize=15&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:071426,50:123B65,100:00C9FF\&height=210\&section=header\&text=KHAN%20NOORI\&fontSize=50\&fontColor=FFFFFF\&fontAlignY=38\&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20%26%20Computer%20Vision%20Engineer\&descSize=15\&descAlignY=60)" width="100%" alt="Khan Noori profile banner"/>
 \</p>
 
-\<p>
-&#x20; \<a href="[https://github.com/KhanNoori123](https://github.com/KhanNoori123)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-KhanNoori123-181717?style=flat&logo=github](https://img.shields.io/badge/GitHub-KhanNoori123-181717?style=flat\&logo=github)"/>
-&#x20; \</a>
-\</p>
+\<h3 align="center">Engineering Software · Building Intelligent Systems · Connecting Technologies\</h3>
 
-\</div>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Software_Engineering-0A192F?style=for-the-badge&logo=code&logoColor=00D9FF](https://img.shields.io/badge/Software_Engineering-0A192F?style=for-the-badge\&logo=code\&logoColor=00D9FF)" />   \<img src="[https://img.shields.io/badge/Artificial_Intelligence-0A192F?style=for-the-badge&logo=probot&logoColor=00D9FF](https://img.shields.io/badge/Artificial_Intelligence-0A192F?style=for-the-badge\&logo=probot\&logoColor=00D9FF)" />   \<img src="[https://img.shields.io/badge/Computer_Vision-0A192F?style=for-the-badge&logo=opencv&logoColor=00D9FF](https://img.shields.io/badge/Computer_Vision-0A192F?style=for-the-badge\&logo=opencv\&logoColor=00D9FF)" /> \</p>
+
+\<p align="center">   \<a href="[https://github.com/KhanNoori123](https://github.com/KhanNoori123)">     \<img src="[https://img.shields.io/badge/GitHub-KhanNoori123-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-KhanNoori123-181717?style=flat-square\&logo=github)" />   \</a> \</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Full-Stack Software Engineer focused on designing, engineering, and developing scalable software applications, intelligent AI systems, and embedded solutions. I enjoy solving complex engineering problems through software architecture, modern web technologies, artificial intelligence, and hardware-software integration.
+I am a **Full-Stack Software Engineer** specializing in designing, engineering, and developing scalable software applications, intelligent AI systems, and embedded solutions.
 
-- 💻 **Full-Stack Software Engineering:** Python, Django, Django REST Framework, React.js.
-- ⚙️ **Backend Engineering:** System Architecture, REST APIs, Database Design, Authentication, Real-Time Systems.
-- 🎨 **Frontend Engineering:** React.js, JavaScript, Tailwind CSS, Responsive UI.
-- 🧠 **AI & Computer Vision:** Deep Learning, OpenCV, Object Detection, Object Tracking, Image Processing.
-- 🔌 **Embedded Systems & IoT:** NVIDIA Jetson, Raspberry Pi, Arduino, Edge AI.
-- 🚀 **Project Experience:** 10+ practical AI, Computer Vision, and IoT projects.
-- 🏢 **Enterprise Software:** TTRA Management Information System (TTRA-MIS).
-- 🌐 **Independent Engineering:** AJMO Organization Management System.
+My work combines software architecture, backend and frontend engineering, artificial intelligence, and hardware-software integration.
+
+| Engineering Area          | Technologies & Expertise                  |
+| ------------------------- | ----------------------------------------- |
+| 💻 Full-Stack Engineering | Python, Django, DRF, React.js             |
+| ⚙️ Backend Engineering    | REST APIs, System Architecture, Databases |
+| 🎨 Frontend Engineering   | React.js, JavaScript, Tailwind CSS        |
+| 🧠 AI & Computer Vision   | OpenCV, Deep Learning, Object Detection   |
+| 🔌 Embedded Systems       | NVIDIA Jetson, Raspberry Pi, Arduino      |
+| 🌐 IoT & Edge Computing   | Embedded Python, Hardware Integration     |
+
+- 🚀 Developed 10+ practical AI, Computer Vision, and IoT projects.
+- 🏢 Professional experience with TTRA Management Information System (TTRA-MIS).
+- 🌐 Independently engineered AJMO Organization Management System.
 
 ---
 
-## ⚡ Technical Skills & Technologies
+## ⚡ Technical Skills
 
-\<div align="center">
+\<p align="center">\<b>PROGRAMMING LANGUAGES\</b>\</p>
 
-### Programming Languages
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,cpp,html,css\&theme=dark)" alt="Programming languages"/>
+\</p>
 
-\<img src="[https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,cpp,html,css\&theme=dark)"/>
+\<p align="center">\<b>FULL-STACK SOFTWARE ENGINEERING\</b>\</p>
 
-### Full-Stack & Software Engineering
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,react,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=django,react,tailwind,bootstrap\&theme=dark)" alt="Web development technologies"/>
+\</p>
 
-\<img src="[https://skillicons.dev/icons?i=django,react,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=django,react,tailwind,bootstrap\&theme=dark)"/>
+\<p align="center">\<b>AI, COMPUTER VISION & EMBEDDED SYSTEMS\</b>\</p>
 
-### Artificial Intelligence & Computer Vision
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark](https://skillicons.dev/icons?i=raspberrypi,arduino\&theme=dark)" alt="Embedded platforms"/>
+&#x20; \<br/>
+&#x20; \<img src="[https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv](https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square\&logo=opencv)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NVIDIA_Jetson-Embedded_AI-76B900?style=flat-square&logo=nvidia](https://img.shields.io/badge/NVIDIA_Jetson-Embedded_AI-76B900?style=flat-square\&logo=nvidia)"/>
+\</p>
 
-\<img src="[https://skillicons.dev/icons?i=opencv&theme=dark](https://skillicons.dev/icons?i=opencv\&theme=dark)"/>
+\<p align="center">\<b>DATABASES & DEVELOPMENT TOOLS\</b>\</p>
 
-### Embedded Systems & IoT
-
-\<img src="[https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark](https://skillicons.dev/icons?i=raspberrypi,arduino\&theme=dark)"/>
-
-### Databases & Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=postgres,sqlite,redis,git,github,linux,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,sqlite,redis,git,github,linux,vscode\&theme=dark)"/>
-
-\</div>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,sqlite,redis,git,github,linux,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,sqlite,redis,git,github,linux,vscode\&theme=dark)" alt="Databases and development tools"/>
+\</p>
 
 **Additional Technologies**
 
-- **Backend:** Django REST Framework, Celery, Django Channels, WebSockets.
-- **Frontend:** Axios, React Router, Material UI.
-- **AI:** Deep Learning, Image Processing, Object Detection & Tracking.
-- **Embedded:** NVIDIA Jetson, Embedded Python, Edge Computing.
-- **Databases:** PostgreSQL, SQLite, Redis.
+- Backend: Django REST Framework, Celery, Django Channels, WebSockets.
+- Frontend: Axios, React Router, Material UI.
+- AI: Deep Learning, Image Processing, Object Detection & Tracking.
+- Embedded: NVIDIA Jetson, Embedded Python, Edge Computing.
 
 ---
 
 ## 🚀 Featured Engineering Projects
 
-### 01. TTRA Management Information System (TTRA-MIS)
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**Enterprise-Level Management Information Platform**
+### 01. TTRA-MIS
 
-An enterprise-level software platform integrating multiple organizational applications and business operations into one centralized management system.
+**Enterprise Management Information System**
+
+Enterprise-level platform integrating organizational applications into a centralized management system.
 
 **Core Modules**
 
-- Human Resources & Attendance Management.
-- Financial Management.
-- Procurement Management.
-- Document Archiving & Workflow Automation.
-- Project Management.
-- Medical Clinic Management.
-- Real-Time Communication & Notifications.
+- Human Resources & Attendance
+- Financial Management
+- Procurement Management
+- Document Archiving & Workflow
+- Project Management
+- Medical Clinic Management
+- Real-Time Communication
 
 **Role:** Full-Stack Software Engineer
 
-**Technology Stack**
+**Stack:** Python, Django, DRF, React, PostgreSQL, Redis, Celery.
 
-`Python` `Django` `DRF` `React.js` `PostgreSQL` `Redis` `Celery` `Django Channels`
+\<sub>Private repository due to organizational confidentiality.\</sub>
 
-\<sub>Source code is maintained in a private repository due to organizational confidentiality.\</sub>
+\</td>
+\<td width="50%" valign="top">
 
----
+### 02. AJMO
 
-### 02. AJMO – Organization Management System
+**Organization Management System**
 
-**Independent Full-Stack Software Engineering Project**
-
-An independently engineered organizational management platform featuring a comprehensive administrative dashboard and public-facing website.
+Independently engineered full-stack organizational platform with an administrative dashboard and public website.
 
 **Core Features**
 
-- Administrative Dashboard & User Management.
-- Authentication & Role-Based Access Control.
-- News, Announcements & Meeting Management.
-- Image & Video Management.
-- Content Publishing & Administration.
-- Interactive Maps & Location Management.
-- Search, Filtering & Database Operations.
-- Responsive Public Website.
+- Admin Dashboard & User Management
+- Authentication & Role-Based Access
+- News & Announcements
+- Media Management
+- Content Publishing
+- Interactive Maps
+- Responsive Public Website
 
 **Role:** Independent Full-Stack Software Engineer
 
-**Technology Stack**
+**Stack:** Python, Django, DRF, React, Tailwind CSS, SQLite, Leaflet.
 
-`Python` `Django` `DRF` `React.js` `Tailwind CSS` `SQLite` `Axios` `Leaflet`
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
----
+### 03. Electronics E-commerce
 
-### 03. Electronics E-commerce Platform
+**Electronics Shopping Platform**
 
-**Modern Electronics Shopping & Management System**
-
-A React-based e-commerce platform developed for electronic products, including power banks and portable power stations.
+React-based online electronics store for products including power banks and portable power stations.
 
 **Core Features**
 
-- Electronics Product Catalog.
-- Product Search & Filtering.
-- Individual Product Details.
-- Shopping Cart Management.
-- Business Analytics Dashboard.
-- Responsive User Interface.
-- Interactive Components.
+- Product Catalog
+- Search & Filtering
+- Product Details
+- Shopping Cart
+- Business Analytics Dashboard
+- Responsive Interface
 
 **Role:** Software Engineer
 
-**Technology Stack**
+**Stack:** React.js, JavaScript, HTML5, CSS3.
 
-`React.js` `JavaScript` `HTML5` `CSS3`
+\</td>
+\<td width="50%" valign="top">
 
----
+### 04. AI, Computer Vision & IoT
 
-### 04. AI, Computer Vision & IoT Engineering Projects
+**Intelligent Vision & Embedded Systems**
 
-**Intelligent Vision Systems & Embedded Computing**
-
-A collection of 10+ practical engineering projects involving artificial intelligence, computer vision, image processing, embedded computing, and connected hardware.
+A collection of 10+ practical engineering projects.
 
 **Development Areas**
 
-- Real-Time Object Detection & Tracking.
-- Image and Video Processing Applications.
-- AI-Powered Vision Systems.
-- NVIDIA Jetson-Based Applications.
-- Raspberry Pi Applications.
-- Arduino & Microcontroller Projects.
-- IoT Systems & Hardware-Software Integration.
-- Embedded AI & Edge Computing.
+- Real-Time Object Detection & Tracking
+- Image & Video Processing
+- AI-Powered Vision Systems
+- NVIDIA Jetson Applications
+- Raspberry Pi Applications
+- Arduino & Microcontrollers
+- IoT & Hardware Integration
+- Edge AI
 
-**Technology Stack**
+**Stack:** Python, OpenCV, C/C++, Jetson, Raspberry Pi, Arduino.
 
-`Python` `OpenCV` `C/C++` `NVIDIA Jetson` `Raspberry Pi` `Arduino`
-
----
-
-## 🎯 Areas of Expertise & Engineering Interests
-
-\<div align="center">
-
-| Software Engineering            | AI & Intelligent Systems      |
-| :------------------------------ | :---------------------------- |
-| Full-Stack Software Engineering | Artificial Intelligence       |
-| Backend Engineering             | Computer Vision               |
-| Software Architecture           | Deep Learning                 |
-| REST API Development            | Object Detection & Tracking   |
-| Database Engineering            | Image Processing              |
-| Real-Time Applications          | Intelligent Vision Systems    |
-| Embedded Software               | Edge AI                       |
-| IoT Integration                 | Robotics & Autonomous Systems |
-
-\</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📊 GitHub Statistics & Analytics
+## 🎯 Engineering Interests
 
-\<div align="center">
+| Software Engineering   | AI & Intelligent Systems      |
+| ---------------------- | ----------------------------- |
+| Full-Stack Engineering | Artificial Intelligence       |
+| Backend Engineering    | Computer Vision               |
+| Software Architecture  | Deep Learning                 |
+| REST API Development   | Object Detection & Tracking   |
+| Database Engineering   | Image Processing              |
+| Real-Time Applications | Intelligent Vision Systems    |
+| Embedded Software      | Edge AI                       |
+| IoT Integration        | Robotics & Autonomous Systems |
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=KhanNoori123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=KhanNoori123\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics"/>
+---
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KhanNoori123&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KhanNoori123\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
+## 📊 GitHub Analytics
 
-\<br/>
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=KhanNoori123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=KhanNoori123\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub statistics"/>
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KhanNoori123&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KhanNoori123\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/>
+\</p>
 
-\<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=KhanNoori123&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=KhanNoori123\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
-
-\</div>
+\<p align="center">
+&#x20; \<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=KhanNoori123&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=KhanNoori123\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"/>
+\</p>
 
 ---
 
 ## 🐍 Contribution Activity
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/KhanNoori123/KhanNoori123/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/KhanNoori123/KhanNoori123/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake Animation"/>
-
-\</div>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/KhanNoori123/KhanNoori123/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/KhanNoori123/KhanNoori123/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake"/>
+\</p>
 
 ---
 
-\<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:071426,100:123B65&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:071426,100:123B65\&height=3)" width="100%" alt="Section divider"/>
+\</p>
 
-## 💡 Engineering the Future Through Software & Intelligence
+\<h2 align="center">💡 Engineering the Future Through Software & Intelligence\</h2>
 
-**Building scalable software, intelligent AI systems, and connected technologies.**
+\<p align="center">   \<b>Full-Stack Software Engineering | Artificial Intelligence | Computer Vision | Embedded Systems\</b> \</p>
 
-\<p>   \<a href="[https://github.com/KhanNoori123](https://github.com/KhanNoori123)">     \<img src="[https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/KhanNoori123](https://github.com/KhanNoori123)">     \<img src="[https://img.shields.io/badge/EXPLORE_MY_GITHUB-00B8D9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_GITHUB-00B8D9?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
 
-⭐ Thanks for visiting my profile!
+\<p align="center">⭐ Thanks for visiting my profile!\</p>
 
-\</div>
-
-\<!-- END OF PROFILE README -->
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:123B65,100:071426&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9FF,50:123B65,100:071426\&height=100\&section=footer)" width="100%" alt="Footer banner"/> \</p>
